@@ -1,0 +1,15 @@
+c:\Users\HP\weather-analysis/
+├── data/                          # Dataset storage
+│   ├── raw/                       # Place Kaggle CSV here
+│   └── processed/                 # Cleaned data
+├── notebooks/                     # Analysis notebooks
+│   └── 01_data_exploration.ipynb  # ✅ Ready to use!
+├── analysis/
+│   └── data_cleaning.py           # Data utilities
+├── models/                        # Trained models
+├── visualizations/                # Generated plots
+├── reports/
+│   └── PM_ACCELERATOR_MISSION.md  # ✅ Mission guide
+├── README.md                      # Project overview
+├── setup.md                       # Installation guide
+└── requirements.txt               # Dependencies
